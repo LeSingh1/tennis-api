@@ -1,14 +1,14 @@
 {
   "sport": "tennis",
   "league": "atp",
-  "date": "20261122",
+  "date": "20261209",
   "count": 1,
   "games": [
     {
-      "id": "339-2026",
-      "name": "Nitto ATP Finals",
-      "shortName": "Nitto ATP Finals",
-      "date": "2026-11-15T05:00Z",
+      "id": "865-2026",
+      "name": "Next Gen ATP Finals",
+      "shortName": "Next Gen ATP Finals",
+      "date": "2026-12-09T05:00Z",
       "completed": false,
       "home": null,
       "away": null
