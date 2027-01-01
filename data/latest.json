@@ -1,14 +1,23 @@
 {
   "sport": "tennis",
   "league": "atp",
-  "date": "20261231",
-  "count": 1,
+  "date": "20270101",
+  "count": 2,
   "games": [
     {
       "id": "970-2027",
       "name": "Brisbane International presented by ANZ",
       "shortName": "Brisbane International presented by ANZ",
       "date": "2026-12-31T05:00Z",
+      "completed": false,
+      "home": null,
+      "away": null
+    },
+    {
+      "id": "925-2027",
+      "name": "ASB Classic",
+      "shortName": "ASB Classic",
+      "date": "2027-01-01T05:00Z",
       "completed": false,
       "home": null,
       "away": null
